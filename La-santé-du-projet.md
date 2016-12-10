@@ -12,3 +12,11 @@ Néanmoins, il peut toujours rester quelques coquilles et donc, comme dit dans l
 La FAQ ne dispose pas réellement de versionning, mais chaque mise à jour est taggée de cette manière:
 
 `jour.mois.année`
+
+
+***
+
+
+#### < [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki/Le-but-du-projet)
+
+#### > [Page suivante](https://github.com/Songbird0/Rust_FAQ/wiki/A-propos-des-contributeurs)
