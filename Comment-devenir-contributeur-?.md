@@ -23,6 +23,8 @@ Le contenu ajouté au dépôt ne doit pas forcément être appliqué immédiatem
 
 - Vous devez connaître (même de loin) git.
   - Savoir ce qu'est un commit suffira, savoir lire des commits.
+- Savoir au moins lire le markdown.
+  - Vous devrez convertir ce qui est écrit en markdown en bbcode, donc il faut savoir à quoi correspond les éléments de syntaxe de markdown.
 - Posséder un compte sur une des plateformes cibles.
   - pour le moment seul [developpez](developpez.com) héberge cette ressource, un compte là-bas sera donc nécessaire
 - Avoir au moins une journée entière de libre dans le mois.
@@ -39,4 +41,7 @@ La veille ne vous passionne pas ? Vous souhaiteriez rédiger également la FAQ ?
 
 Les prérequis sont exactement les mêmes que pour les veilleurs, il faudra simplement savoir écrire en markdown et savoir utiliser correctement git.
 Si vous ne savez ni écrire en markdown, ni utiliser git, vous trouverez tout ce dont vous avez besoin dans l'aide de github.
+
 **Note**: Si vous êtes autonome, postulez même si vous ne savez utiliser ni l'un ni l'autre.
+
+A très bientôt !
