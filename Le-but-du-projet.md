@@ -5,3 +5,6 @@ Une fois ceci fait, n'hésitez pas à me contacter, ou directement fork ce dép�
 Vous l'aurez compris, cette FAQ Rust a été (et est encore) un prétexte pour en apprendre plus sur le langage et immortaliser toutes les solutions que j'ai trouvé pour parer les problèmes rencontrés, en espérant maintenant qu'elle serve à quelqu'un d'autre que moi.
 
 Bonne lecture !
+
+#### < [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki)
+#### > [Page suivante](https://github.com/Songbird0/Rust_FAQ/wiki/La-sant%C3%A9-du-projet)
