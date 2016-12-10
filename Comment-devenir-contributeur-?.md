@@ -45,3 +45,7 @@ Si vous ne savez ni écrire en markdown, ni utiliser git, vous trouverez tout ce
 **Note**: Si vous êtes autonome, postulez même si vous ne savez utiliser ni l'un ni l'autre.
 
 A très bientôt !
+
+***
+
+#### < [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki/A-propos-des-contributeurs)
