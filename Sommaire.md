@@ -1,6 +1,3 @@
-Rust FAQ
-------
-
 ## Introduction
 
 Bonjour et bienvenue sur le wiki du dépôt ! 
