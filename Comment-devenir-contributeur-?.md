@@ -2,7 +2,7 @@ La FAQ est encore jeune et immature, mais elle grandi à vue d’œil !
 
 Nous comptons ce 10 décembre 2016 **2264** lignes, chacune d'elles composant le document qui vous est proposé, et la maintenance de cette dernière commence déjà à être relativement compliquée, sans parler de la mise à jour des autres plateformes qui hébergent cette FAQ, notamment [developpez](developpez.com).
 
-### Appel à la contribution
+### Appel à contribution
 
 Il n'est pas question d'être totalement à jour par rapport aux plateformes qui hébergent le contenu, mais de s'en rapprocher un maximum pour éviter de trop grands écarts.
 C'est pourquoi je cherche une (ou plusieurs, max 2 veilleurs) personne qui serait motivée pour effectuer une veille sur le dépôt.
