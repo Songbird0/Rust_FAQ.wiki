@@ -1,4 +1,4 @@
-- [Le but du projet](#)
+- [Le but du projet](https://github.com/Songbird0/Rust_FAQ/wiki/Le-but-du-projet)
 - [La santé du projet](#)
 - [A propos des contributeurs](#)
 - [Comment devenir contributeur ?](#)
