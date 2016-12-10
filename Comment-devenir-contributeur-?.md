@@ -5,7 +5,7 @@ Nous comptons ce 10 décembre 2016 **2264** lignes, chacune d'elles composant le
 ### Appel à la contribution
 
 Il n'est pas question d'être totalement à jour par rapport aux plateformes qui hébergent le contenu, mais de s'en rapprocher un maximum pour éviter de trop grands écarts.
-C'est pourquoi je cherche une (ou plusieurs, max 2 veilleurs) personnes qui seraient motivées pour effectuer une veille sur le dépôt.
+C'est pourquoi je cherche une (ou plusieurs, max 2 veilleurs) personne qui serait motivée pour effectuer une veille sur le dépôt.
 
 #### Veille
 
