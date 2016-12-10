@@ -1,1 +1,1 @@
-< [Accueil](https://github.com/Songbird0/Rust_FAQ/wiki) | [La santé du projet](https://github.com/Songbird0/Rust_FAQ/wiki/La-sant%C3%A9-du-projet) >
+Si vous souhaitez obtenir plus d'informations à propos de ce qui a été rédigé dans ce wiki, vous pouvez me contacter par mail à chaacygg[at]gmail[dot]com ou directement en message privé sur [developpez](http://www.developpez.net/forums/u897329/songbird_/).
