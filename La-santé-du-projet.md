@@ -1,6 +1,6 @@
 Aussi longtemps que j'étudierai le langage Rust, cette FAQ sera mise à jour autant de fois que nécessaire pour continuer à proposer des solutions récentes, et éviter ainsi "d'enseigner" des pratiques parfois contre-productives.
 
-La dernière mise à jour du dépôt a été effectuée le 8 décembre 2016.
+La dernière mise à jour du dépôt a été effectuée le 17 février 2017.
 
 ### Lire ou ne pas lire ?
 
