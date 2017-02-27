@@ -1,6 +1,6 @@
 La FAQ est encore jeune et immature, mais elle grandi à vue d’œil !
 
-Nous comptons ce 10 décembre 2016 **2264** lignes, chacune d'elles composant le document qui vous est proposé, et la maintenance de cette dernière commence déjà à être relativement compliquée, sans parler de la mise à jour des autres plateformes qui hébergent cette FAQ, notamment [developpez](developpez.com).
+Nous comptons ce 27 février 2017 **2345** lignes, chacune d'elles composant le document qui vous est proposé, et la maintenance de cette dernière commence déjà à être relativement compliquée, sans parler de la mise à jour des autres plateformes qui hébergent cette FAQ, notamment [developpez](developpez.com).
 
 ### Appel à contribution
 
