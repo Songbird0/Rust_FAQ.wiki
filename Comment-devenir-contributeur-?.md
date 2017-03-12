@@ -48,4 +48,4 @@ A très bientôt !
 
 ***
 
-#### < [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki/A-propos-des-contributeurs)
+#### [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki/A-propos-des-contributeurs) < | > Page suivante
