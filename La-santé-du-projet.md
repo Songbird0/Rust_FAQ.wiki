@@ -9,7 +9,7 @@ Néanmoins, il peut toujours rester quelques coquilles et donc, comme dit dans l
 
 ### Versionning
 
-La FAQ ne dispose pas réellement de versionning, mais chaque mise à jour est taggée de cette manière:
+Les nouvelles versions de la FAQ sont taggées de cette manière:
 
 `jour.mois.année`
 
