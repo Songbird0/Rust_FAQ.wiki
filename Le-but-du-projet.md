@@ -8,5 +8,4 @@ Bonne lecture !
 
 ***
 
-#### < [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki)
-#### > [Page suivante](https://github.com/Songbird0/Rust_FAQ/wiki/La-sant%C3%A9-du-projet)
+#### [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki) < | > [Page suivante](https://github.com/Songbird0/Rust_FAQ/wiki/La-sant%C3%A9-du-projet)
