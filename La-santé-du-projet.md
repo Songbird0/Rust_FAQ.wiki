@@ -17,6 +17,4 @@ La FAQ ne dispose pas réellement de versionning, mais chaque mise à jour est t
 ***
 
 
-#### < [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki/Le-but-du-projet)
-
-#### > [Page suivante](https://github.com/Songbird0/Rust_FAQ/wiki/A-propos-des-contributeurs)
+#### [Page précédente](https://github.com/Songbird0/Rust_FAQ/wiki/Le-but-du-projet) < | > [Page suivante](https://github.com/Songbird0/Rust_FAQ/wiki/A-propos-des-contributeurs)
